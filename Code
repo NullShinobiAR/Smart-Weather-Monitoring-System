@@ -5,7 +5,7 @@
 // --- Blynk IoT template info ---
 #define BLYNK_TEMPLATE_ID "TMPL3qMf53Y_3"
 #define BLYNK_TEMPLATE_NAME "New begining"
-#define BLYNK_AUTH_TOKEN "CphWA0jSlKdVeQbrDhtDjLzyh3bi6Ijg"
+#define BLYNK_AUTH_TOKEN "CphWAdVeQbrxxxxxxxxxxxxxxx"
 
 #include <BlynkSimpleEsp32.h>  // Blynk library
 
@@ -15,7 +15,7 @@ const char* password = "";
 
 // -------- THINGSPEAK DETAILS --------
 unsigned long channelID = 3249645;        
-const char* writeAPIKey = "U3JRSI2KOILHPC5L";  // ThingSpeak Write API Key
+const char* writeAPIKey = "U3J";  // ThingSpeak Write API Key
 
 // -------- DHT22 SETTINGS --------
 #define DHTPIN 15
